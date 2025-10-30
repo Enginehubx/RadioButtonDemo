@@ -51,7 +51,7 @@ public class RadioButtonDemo extends JFrame implements ActionListener {
         add(textLabel);
 
         // Window setup
-        setSize(350, 400);
+        setSize(720, 1080);
         setVisible(true);
     }
 
